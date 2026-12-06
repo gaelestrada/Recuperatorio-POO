@@ -1,0 +1,7 @@
+C:\Users\juanl\source\repos\TP1-Recu-GaelEstrada\TP1-Recu-GaelEstrada\bin\Debug\TP1-Recu-GaelEstrada.exe.config
+C:\Users\juanl\source\repos\TP1-Recu-GaelEstrada\TP1-Recu-GaelEstrada\bin\Debug\TP1-Recu-GaelEstrada.exe
+C:\Users\juanl\source\repos\TP1-Recu-GaelEstrada\TP1-Recu-GaelEstrada\bin\Debug\TP1-Recu-GaelEstrada.pdb
+C:\Users\juanl\source\repos\TP1-Recu-GaelEstrada\TP1-Recu-GaelEstrada\obj\Debug\TP1-Recu-GaelEstrada.csproj.AssemblyReference.cache
+C:\Users\juanl\source\repos\TP1-Recu-GaelEstrada\TP1-Recu-GaelEstrada\obj\Debug\TP1-Recu-GaelEstrada.csproj.CoreCompileInputs.cache
+C:\Users\juanl\source\repos\TP1-Recu-GaelEstrada\TP1-Recu-GaelEstrada\obj\Debug\TP1-Recu-GaelEstrada.exe
+C:\Users\juanl\source\repos\TP1-Recu-GaelEstrada\TP1-Recu-GaelEstrada\obj\Debug\TP1-Recu-GaelEstrada.pdb
